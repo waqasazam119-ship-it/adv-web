@@ -1,0 +1,4 @@
+Universal selector:*{}
+Type selector:{tag name }
+Class selector:.{}
+id selector:{#}

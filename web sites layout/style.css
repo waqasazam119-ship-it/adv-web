@@ -1,0 +1,123 @@
+.container {
+    width: 1000px;
+    height: auto;
+    background-color: aquamarine;
+ margin: auto;
+}
+.navi{
+    width: 1000px;
+    height: 100px;
+    background-color: #5fe22b;
+}
+.header {
+    width: 1000px;
+    height: 70px;
+    background-color: blue;
+}
+
+.left{
+    width: 250px;
+    height: 800px;
+    background-color: rgb(255, 0, 0);
+    float: left;
+}
+.main {
+    width: 500px;
+    height: 800px;
+    background-color: rgb(43, 226, 113);
+    float: left;
+}
+.right{
+    width: 250px;
+    height: 800px;
+    background-color: rgb(255, 0, 0);
+    
+    float: right;
+}
+ .rightin{
+        width: 250px;
+        height: 250px;
+        background-color: hwb(187 0% 0%);
+        float: right;
+    }
+
+    .g{
+        width: 200px;
+        height: 100px;
+        background-color: yellow;
+        margin-left: 25px;
+        margin-top: 14px;
+    }
+.footer {
+    width: 1000px;
+    height: 40px;
+    background-color: #fcff33;
+   clear: both;
+    margin-bottom: 20px;
+}
+.box {
+    width: 200px;
+    height: 250px;
+    background-color: rgb(217, 255, 0);
+    margin-left: 20px;
+    margin-bottom: 20px;
+    margin-top: 35px;
+    float: left;
+}
+.box7 {
+    width: 200px;
+    height: 250px;
+    background-color: rgb(217, 255, 0);
+    margin-left: 20px;
+    margin-bottom: 20px;
+    margin-top: 35px;
+    float: left;
+}
+
+
+    .box2 {
+    width: 200px;
+    height: 250px;
+    background-color: rgb(255, 0, 179);
+    margin-left: 20px;
+    margin-bottom: 20px;
+    margin-top: 15px;
+    float: left;
+   
+    }
+
+.box3 {
+    width: 300px;
+    height: 200px;
+    background-color: rgb(0, 81, 255);
+   margin-left: 90px;
+    margin-bottom: 20px;
+    float: left;
+}
+    
+   ul li{
+        font-size: 25px;
+margin-top: 55px;
+    
+    }
+
+    .rounded{
+        border-top-left-radius: 70px;
+        width: 150px;
+        height: 250px;
+        background-color: rgb(137, 43, 226);
+        margin-top: 10px;
+        margin-bottom: 10px;
+        float: left;
+        border-top-right-radius: 70px;
+    }
+    .box:hover{
+        width: 100px;
+        height: 100px;
+        
+        
+    }
+
+    
+
+

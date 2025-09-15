@@ -1,0 +1,45 @@
+
+
+div{
+height:100px;
+width:100px;
+margin:10px 0px 0px 0px;
+border-radius:300px;
+}
+
+.one{
+background-color:orange;
+
+
+}
+
+.two{
+background-color:orange;
+margin:15px 0px 0px 0px
+float:;
+
+}
+
+.three{
+background-color:yellow;
+margin:10px 0px 0px 50px
+}
+
+.four{
+background-color:green;
+}
+
+.five{
+background-color:black;
+margin:0px 0px 20px 150px;
+
+}
+.six{
+background-color:black;
+margin:0px 0px 0px 150px;
+}
+.seven{
+background-color:blue;
+margin:0px 0px 0px 300px;
+
+}

@@ -1,0 +1,47 @@
+.parent{
+    width: 400px;
+    height: 300px;
+    background-color: #111;
+  margin: auto;
+    margin-top: 50px;
+    border-radius: 30px;
+    transition: 0.5s;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* overflow: hidden; */
+}
+.child{
+    width: 500px;
+    height: 90px;
+    background-color: rgba(0, 255, 255, 0.452);
+    border-radius: 20px;
+    opacity: 0.8px;
+    position: absolute;
+    transform: rotate(50deg);
+    bottom: -50px;
+    left: -350px;
+    top: 180px;
+    right: -100px;
+    box-shadow: 0px 0px 20px #0ff;;
+    transition: 0.5s;
+    
+}
+h1{
+  color: #0ff;
+  font-size: 2rem;
+  position: relative;
+
+}
+.parent :hover {
+  transform: scale(1.4);
+box-shadow: 0px 0px 0px 20px black;
+  border-radius: 30px;
+}
+.parent:hover .child{
+  bottom: 50px;
+    left: 400px;
+    top: -50px;
+    position: absolute;
+}

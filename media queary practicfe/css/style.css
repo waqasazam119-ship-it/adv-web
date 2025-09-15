@@ -1,0 +1,27 @@
+*{
+     margin: 0;
+    padding: 0;
+    font-family: "Caudex", serif;
+  font-style: normal;
+  box-sizing: border-box;
+}
+.container{
+   max-width: 1100px;
+   background-color: black;
+    height: auto;
+    margin: auto;
+    
+}
+
+nav{
+    max-width: 500;
+    height: 100px;
+    background-color:aqua
+}
+
+nav ul li {
+  display: inline;
+}
+ nav ul li a{
+text-decoration: none;
+}

@@ -1,0 +1,49 @@
+.container{
+    width: 910px;
+    height: 1010px;
+    background-color: #daff75;
+    margin: auto;
+    padding-left: 10px;
+    padding-top: 10px;
+}
+.container >  div { 
+    width: 900px;
+    height: 100px;
+    background-color: rgb(255, 6, 6);
+    margin-bottom: 10px;
+}
+    
+.container > div + div { 
+    width: 900px;
+    height: 100px;
+    background-color: blue;
+
+}
+ 
+.container > div + div + div { 
+    width: 550px;
+    height: 330px;  
+    background-color: rgb(134, 78, 78);
+    float: left ;
+}
+.container > div + div + div + div { 
+    width: 550px;
+    height: 330px;
+    background-color: rgb(6, 255, 6);
+    float: left;
+}
+.container > div + div + div + div + div { 
+    width: 900px;
+    height: 100px;
+    background-color: rgb(197, 6, 255);
+    float: left;
+}
+.container > div + div + div + div + div + div { 
+    width: 340px;
+    height: 670px;
+    background-color: #00b7ff;
+    float: right;
+    margin-top: -790px;
+    margin-right: 10px;
+    
+}

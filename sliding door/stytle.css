@@ -1,0 +1,43 @@
+.parentbox{
+    height: 500px;
+    width: 300px;
+    background:url('4k.jpg');
+    background-size: cover;
+    margin: 0px 40%;
+    position: relative;
+    background-size: 300px 500px;
+   
+}
+
+
+
+
+.childright{
+    width: 150px;
+    height: 500px;
+    background: url('grass.jpg');
+
+    background-size: 250px 520px;
+    float: left;
+    transition: 0.5s;
+
+}
+
+
+.childleft{
+    width: 150px;
+    height: 500px;
+    background: url('grass.jpg');
+    background-size: 250px 520px;
+
+    float: right;
+    transition: 0.5s;
+}
+
+.parentbox:hover .childright{
+    transform: translate( -150px, 0px);
+}
+
+.parentbox:hover .childleft{
+    transform: translate( 150px, 0px);
+}

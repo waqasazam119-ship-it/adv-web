@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Facebook - Sign Up</title>
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background-color: #f0f2f5;
+    }
+    .container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        min-height: 100vh;
+    }
+    .logo {
+        color: #1877f2;
+        font-size: 50px;
+        font-weight: bold;
+        margin-bottom: 20px;
+    }
+    .form-box {
+        background: #fff;
+        padding: 20px;
+        border-radius: 8px;
+        width: 380px;
+        box-shadow: 0px 2px 8px rgba(0,0,0,0.1);
+    }
+    .form-box h2 {
+        margin: 0;
+        font-size: 24px;
+        text-align: center;
+    }
+    .form-box p {
+        text-align: center;
+        font-size: 14px;
+        color: #606770;
+        margin-bottom: 15px;
+    }
+    input, select {
+        width: 100%;
+        padding: 10px;
+        margin-top: 8px;
+        border: 1px solid #ccd0d5;
+        border-radius: 5px;
+        font-size: 14px;
+    }
+    .name-fields {
+        display: flex;
+        gap: 10px;
+    }
+    .dob, .gender {
+        margin-top: 10px;
+    }
+    .dob select {
+        width: 32%;
+    }
+    .gender-options {
+        display: flex;
+        gap: 10px;
+    }
+    .gender-options label {
+        border: 1px solid #ccd0d5;
+        border-radius: 5px;
+        padding: 8px 10px;
+        flex: 1;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+    .small-text {
+        font-size: 11px;
+        color: #606770;
+        margin-top: 10px;
+    }
+    .signup-btn {
+        width: 100%;
+        padding: 10px;
+        margin-top: 15px;
+        background-color: #00a400;
+        color: white;
+        font-size: 16px;
+        font-weight: bold;
+        border: none;
+        border-radius: 6px;
+        cursor: pointer;
+    }
+    .login-link {
+        display: block;
+        text-align: center;
+        color: #1877f2;
+        margin-top: 10px;
+        text-decoration: none;
+        font-size: 14px;
+    }
+</style>
+</head>
+<body>
+<div class="container">
+    <div class="logo">facebook</div>
+    <div class="form-box">
+        <h2>Create a new account</h2>
+        <p>It's quick and easy.</p>
+        <form>
+            <div class="name-fields">
+                <input type="text" placeholder="First name" required>
+                <input type="text" placeholder="Surname" required>
+            </div>
+
+            <div class="dob">
+                <label>Date of birth</label><br>
+                <select>
+                    <option>8</option>
+                </select>
+                <select>
+                    <option>Aug</option>
+                </select>
+                <select>
+                    <option>2025</option>
+                </select>
+            </div>
+
+            <div class="gender">
+                <label>Gender</label><br>
+                <div class="gender-options">
+                    <label>Female <input type="radio" name="gender"></label>
+                    <label>Male <input type="radio" name="gender"></label>
+                    <label>Custom <input type="radio" name="gender"></label>
+                </div>
+            </div>
+
+            <input type="text" placeholder="Mobile number or email address" required>
+            <input type="password" placeholder="New password" required>
+
+            <p class="small-text">
+                People who use our service may have uploaded your contact information to Facebook. Learn more.<br><br>
+                By clicking Sign Up, you agree to our Terms, Privacy Policy and Cookies Policy.
+            </p>
+
+            <button class="signup-btn">Sign Up</button>
+            <a href="#" class="login-link">Already have an account?</a>
+        </form>
+    </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,50 @@
+
+
+.parentbox2{
+    height: 500px;
+    width: 300px;
+    background-color:grey;
+    background-size: cover;
+    background-image:url('waqas.jpeg');
+    margin-left: 40%;
+     perspective: 400px;
+    position: relative;
+}
+
+
+
+.childboxright2{
+    width: 150px;
+    height: 500px;
+    background-image:url('wood.jpg');
+    background-color:blue;
+    background-size: cover;
+    float: left;
+    perspective: 700px;
+    transition: 0.5s;
+}
+
+
+
+.childboxleft2{
+    width: 150px;
+    height: 500px;
+    background-color:green;
+     background-image:url('wood.jpg');
+    background-size: cover;
+    float: right;
+    transition: 0.5s;
+}
+
+.parentbox2:hover .childboxright2{
+    transform: rotateY(60deg);
+    transform-origin: left;
+    
+}
+
+.parentbox2:hover .childboxleft2{
+    transform: rotateY(-60deg);
+    transform-origin: right;
+    
+}
+
